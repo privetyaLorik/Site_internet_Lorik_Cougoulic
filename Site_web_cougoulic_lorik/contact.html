@@ -1,0 +1,86 @@
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Site personnel - Lorik Cougoulic</title>
+    <link rel="stylesheet" href="CSS/Style.css">
+    <!--Police d'écriture-->
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda&family=Inter&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <!--icones-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <!-- Titre -->
+    
+    <h1> Portefolio - Lorik Cougoulic </h1>
+
+    <!-- Barre de recherche -->
+
+    <nav class="navbar">
+        <a href="index.html">Accueil</a>
+        <span>|</span>
+        <a href="about.html">À propos</a>
+        <span>|</span>
+        <a href="Parcour.html">Parcours</a>
+        <span>|</span>
+        <a href="projet.html">Projets</a>
+        <span>|</span>
+        <a href="contact.html">Contact</a>
+        <span>|</span>
+
+
+        <!-- Icones // Pourquoi target="_blank" ? => Ouvre le lien dans un nouvel onglet + L’utilisateur ne quitte pas ton site -->
+
+        <a href="https://www.instagram.com/toncompt" target="_blank">
+            <i class="fa-brands fa-instagram social-icon"></i>
+        </a>
+
+        <span>|</span>
+
+        <a href="https://www.linkedin.com/in/lorik-cougoulic-824b4a344/" target="_blank">
+            <i class="fa-brands fa-linkedin social-icon"></i>
+        </a>
+    </nav>
+
+</header>
+
+<!--Informations personelles et carte interactive-->
+<br><br><br>
+<div class="container5">
+
+    <div class="para_5">
+        <h2>Contact  ✉️</h2>
+        <p>Nom , Prenom: Lorik Cougoulic</p>
+        <p>Adresse: 6 route de Ste Anne d’Auray</p>
+        <p>Ville: 56330 Pluvigner</p>
+        <p>Email proffessionnel: lorik.cougoulic@gmail.com</p>
+        <p>Numéro de téléphone: 07 49 02 15 77</p>
+    </div>
+
+    <iframe 
+    src="https://www.google.com/maps?q=Pluvigner,+France&output=embed"
+    class="frame_maps"
+    loading="lazy">
+    </iframe>
+
+</div>
+
+<form id="mail_barre" class="mail_bar">
+    <input type="email" id="email" placeholder="Rentrez votre mail" required> <!--oblige l'utilisateur à remplir.-->
+    <button type="submit">Envoyer</button>
+</form>
+
+<!-- Bandeau de fin -->
+<footer class="footer2">
+    <p>© 2026 - Lorik Cougoulic</p>
+</footer>
+
+<script src="JS/script.js"></script> <!--Script barre de mail-->   
+</body>
+
+</html>
