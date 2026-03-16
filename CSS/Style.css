@@ -1,0 +1,610 @@
+/* -------------------------------------------------------- */
+.selfi{
+    width:300px;
+    height:auto;
+}
+
+.image_pluv{
+    width:500px;
+    height:auto;
+}
+
+.image_ENSIBS{
+    width:500px;
+    height:auto;
+}
+
+.image_ENSIBS2{
+    width:475px;
+    height:auto;
+}
+
+
+.image_escalade{
+    width:500px;
+    height:auto;
+}
+
+.image_lycee{
+    width:450px;
+    height:auto;
+}
+
+.image_bac{
+    width: 500px;
+    height:auto;
+}
+.image_futur{
+    width: 475px;
+    height:auto;
+
+}
+
+.image_cyber{
+    width: 400px;
+    height:auto;
+}
+
+.image_expat{
+    width: 400px;
+    height:auto;
+}
+
+.image_invest{
+    width: 400px;
+    height:auto;
+}
+
+
+/* -------------------------------------------------------- */
+h1{
+    text-align: center;
+    letter-spacing:2px;
+    font-family:'Bodoni Moda', serif;
+}
+
+h2,h3{
+    font-family:'Bodoni Moda', serif;
+}
+
+.Titre_2{
+    text-align: center;
+    letter-spacing:2px;
+    font-family:'Bodoni Moda', serif;
+    position: absolute;
+    top: 700px;
+    left: 400px;
+
+}
+
+/* -------------------------------------------------------- */
+
+body {   
+    background-color: #F7F6F2;  
+}  
+
+/* -------------------------------------------------------- */
+
+.navbar{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:black;
+    font-family:'Inter', sans-serif;
+    font-weight:300;
+    letter-spacing:3px;
+    margin:0 20px; 
+}
+
+.navbar span{
+    color:black;
+}
+
+.navbar i{
+    transform: scale(0.8);
+}
+
+/* -------------------------------------------------------- */
+
+i{
+    color:black;
+    font-size:24px;
+}
+
+i{
+    color:black;
+    font-size:24px;
+}
+
+.social-icon{
+    font-size:17px;
+    opacity:0.7;
+    transition:0.2s;
+    cursor:pointer;
+}
+
+.social-icon:hover{
+    opacity:1;
+    transform:scale(1.1);
+}
+
+.emoji_ENSIBS{
+    font-size: 120px;
+    cursor: pointer;
+    transition: transform 0.6s ease;
+}
+
+/* -------------------------------------------------------- */
+
+.para_1,.para_10,.para_11,.para_12{
+    font-family: 'Merriweather', serif;
+    letter-spacing: 1px;
+
+    border-radius: 10px;
+    padding: 10px;
+
+    background: rgba(255, 255, 255, 0.2); 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); 
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.para_2{
+    font-family: 'Merriweather', serif;
+    letter-spacing: 1px;
+
+    border-radius: 10px;
+    padding: 10px;
+
+    background: rgba(255, 255, 255, 0.2); 
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.para_3{
+    font-family: 'Merriweather', serif;
+    letter-spacing: 1px;
+
+    border-radius: 10px;
+    padding: 10px;
+
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px); 
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.para_4{
+    font-family: 'Merriweather', serif;
+    letter-spacing: 1px;
+
+    border-radius: 10px;
+    padding: 10px;
+
+    background: rgba(255, 255, 255, 0.2); 
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.para_5{
+    background: #b8c9b1;
+    padding: 25px 35px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    font-family: "Inter", sans-serif;
+    line-height: 1.8;
+    color: #333;
+}
+
+.para_5 p{
+    margin: 10px 0;
+    font-size: 16px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 6px;
+}
+
+.para_5 p:last-child{
+    border-bottom: none;
+}
+
+
+.para_6,.para_7,.para_8,.para_9{
+    font-family: 'Merriweather', serif;
+    letter-spacing: 1px;
+
+    border-radius: 10px;
+    padding: 10px;
+
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px); 
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ------------------------------------------------------- */
+
+.rectangle_1{
+    position: absolute;
+    width: 1485px;
+    height: 345px;
+    background:linear-gradient(135deg, #FBEDC9, #F8E3B8); 
+    top: -5px;
+    left: -50px;
+    border-radius: 0px;
+    z-index: -1;
+}
+
+.rectangle_2{
+    position: absolute;
+    width: 1485px;
+    height: 345px;
+    background: #e6f9ea;
+    top: -5px;
+    right: -50px;
+    border-radius: 0px;
+    z-index: -1;
+}
+
+.rectangle_3{
+    position: absolute;
+    width: 1485px;
+    height: 345px;
+    background: #EAF4FF;
+    top: -5px;
+    left: -50px;
+    border-radius: 0px;
+    z-index: -1;
+}
+
+/*-------------------------------------------------------- */ 
+
+.container1{
+    position: absolute;
+    top: 200px;
+    left: 200px;
+    
+
+    display:flex;
+    align-items:center; 
+    gap:40px; 
+}
+
+.container2{
+    position: absolute;
+    top: 900px;
+    left: 50px;
+    
+
+    display:flex;
+    align-items:center; 
+    gap:40px; 
+
+}
+
+.container3{
+    position:absolute;
+    top: 1300px;
+    right: 50px;
+    
+
+    display:flex;
+    align-items:center; 
+    gap:40px; 
+    flex-direction: row-reverse; 
+
+}
+
+.container4{
+    position:absolute;
+    top: 1700px;
+    left: 50px;
+    
+
+    display:flex;
+    align-items:center; 
+    gap:40px; 
+
+}
+
+.container5{
+    position:absolute;
+    top: 200px;
+    left: 250px;
+    
+    display:flex;
+    align-items:center; 
+    gap:100px; 
+
+}
+
+.container6{
+    position: absolute;
+    top: 405px;
+    left: 100px;
+    
+
+    display:flex;
+    align-items:center; 
+    gap:40px; 
+
+}
+
+.container7{
+    position: absolute;
+    top: 765px;
+    left: 75px;
+    
+
+    display:flex;
+    align-items:center; 
+    gap:40px; 
+
+}
+
+.container8{
+    position: absolute;
+    top: 1165px;
+    left: 100px;
+    
+
+    display:flex;
+    align-items:center; 
+    gap:40px; 
+
+}
+
+.container9{
+    position: absolute;
+    top: 1565px;
+    left: 100px;
+    
+
+    display:flex;
+    align-items:center; 
+    gap:40px; 
+
+}
+
+.container10{
+    position: absolute;
+    top: 200px;
+    left: 135px;
+    
+
+    display:flex;
+    align-items:center; 
+    gap:40px; 
+}
+
+.container11{
+    position: absolute;
+    top: 500px;
+    left: 135px;
+    
+
+    display:flex;
+    align-items:center; 
+    gap:40px;
+}
+
+.container12{
+    position: absolute;
+    top: 800px;
+    left: 135px;
+    
+
+    display:flex;
+    align-items:center; 
+    gap:40px; 
+}
+
+
+/*-------------------------------------------------------- */ 
+
+.footer{
+    width: 1485px;
+    height: 100px;
+    background: linear-gradient(to right, #f8f8f8, #ffffff, #f8f8f8);
+    color: #444;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 14px;
+    letter-spacing: 1px;
+    border-top: 1px solid #eaeaea;
+    position: absolute;
+    top: 2100px;
+}
+
+.footer2{
+    width: 1485px;
+    height: 100px;
+    background: linear-gradient(to right, #f8f8f8, #ffffff, #f8f8f8);
+    color: #444;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 14px;
+    letter-spacing: 1px;
+    border-top: 1px solid #eaeaea;
+    position: absolute;
+    top: 900px;
+}
+
+.footer_projet{
+    width: 1485px;
+    height: 100px;
+    background: linear-gradient(to right, #f8f8f8, #ffffff, #f8f8f8);
+    color: #444;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 14px;
+    letter-spacing: 1px;
+    border-top: 1px solid #eaeaea;
+    position: absolute;
+    top: 1150px;
+}
+
+/*------------------------------------------------------- */ 
+
+.frame_maps{
+    width: 500px;
+    height: 360px;
+    border-radius: 12px;
+    border-color: #333;
+}
+
+/*-------------------------------------------------------- */ 
+
+.mail_bar{
+    display: flex;
+    width: 700px;
+    background: #b8c9b1;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    overflow: hidden;
+    position: absolute;
+    top: 650px;
+    left: 400px;
+}
+
+.mail_bar input{
+    flex: 1;
+    border: none;
+    padding: 12px 18px;
+    font-size: 14px;
+    outline: none;
+    background-color: #b8c9b1;
+}
+
+.mail_bar button{
+    border: none;
+    padding: 12px 20px;
+    background: #b8c9b1;
+    color: black;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.mail_bar button:hover{
+    background: #b8c9b1;
+}
+
+/*-------------------------------------------------------- */ 
+
+.timeline{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 7px;
+    background-color: #5a7cff;
+    display: flex;
+    z-index: 1000;
+}
+
+.timeline-step1{
+    position: fixed;
+    top: 0;
+    left: 300px;
+    width: 100%;
+    display: flex;
+    gap: 4px;
+    z-index: 1000;
+}
+
+.drap1,.drap2,.drap3,.drap4{
+    opacity: 0;
+    z-index: 1000;
+}
+
+.timeline-step2{
+    position: fixed;
+    top: 0;
+    left: 600px;
+    width: 100%;
+    display: flex;
+    z-index: 1000;
+}
+
+.timeline-step3{
+    position: fixed;
+    top: 0;
+    left: 900px;
+    width: 100%;
+    display: flex;
+    z-index: 1000;
+}
+
+.timeline-step4{
+    position: fixed;
+    top: 0;
+    left: 1200px;
+    width: 100%;
+    display: flex;
+    z-index: 1000;
+}
+
+
+/*--------------------------------------------------------- */ 
+
+.parcours-intro{
+    text-align: center;
+    margin-top: 75px;
+    margin-bottom: 75px;
+}
+
+
+.parcours-title{
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: #1a1a1a;
+    position: relative;
+    display: inline-block;
+
+    opacity: 0;
+    transform: translateY(20px);
+    animation: titleAppear 1.2s ease forwards;
+}
+
+/*-------------------------------------------------------- */ 
+
+.parcours-title::after{
+    content: "";
+    position: absolute;
+    left: 0px;
+    bottom: -12px;
+    width: 0%;
+    height: 3px;
+    background: #5a7cff;
+
+    animation: lineDraw 1.2s ease forwards;
+    animation-delay: 0.5s;
+}
+
+
+
+@keyframes titleAppear{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+@keyframes lineDraw{
+    to{
+        width: 100%;
+    }
+}
+
